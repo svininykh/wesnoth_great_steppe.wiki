@@ -3,7 +3,7 @@
 **Версия:** 1.0.0  
 **Дата:** 30 августа 2026 года  
 **Статус:** готово к публикации  
-**Связанные документы:** [Concept Book](Concept-Book); [Character Guide](Character-Guide)
+**Связанные документы:** [Concept Book](Concept-Book); [Справочник персонажей](Character-Guide)
 
 ## 1. Место в пилотной серии
 
